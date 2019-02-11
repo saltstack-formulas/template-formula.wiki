@@ -1,3 +1,7 @@
+UPDATE: This has effectively been processed into the https://github.com/orgs/saltstack-formulas/projects/1[main SaltStack Formulas project].
+
+'''
+
 This is a (temporary) page to capture the initial discussions had about improvements that can be made to SaltStack Formulas.  The idea is for this content to be processed into separate (permanent) pages for planning and decision-making purposes.
 
 '''
