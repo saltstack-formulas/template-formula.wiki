@@ -324,5 +324,5 @@
 . Third character:
 .. `X`: Included in platforms enabled by default in all matrices
 .. `-`: Normally commented out in all matrices
-. Special case (`___`):
+. Special case (`\___`):
 .. Possible/planned upcoming images
