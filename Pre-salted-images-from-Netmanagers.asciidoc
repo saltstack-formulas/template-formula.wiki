@@ -1,4 +1,5 @@
 NOTE: All `develop` images need to point to the new upstream `master` branch instead.  We'll have to work out naming issues, though.
+
 NOTE: This page will be useful for future planning: https://github.com/saltstack/salt/issues/55009#issue-506814412.
 
 .Collected on 2019-09-28
