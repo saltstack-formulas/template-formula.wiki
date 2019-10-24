@@ -1,8 +1,4 @@
-NOTE: All `develop` images need to point to the new upstream `master` branch instead.  We'll have to work out naming issues, though.
-
-NOTE: This page will be useful for future planning: https://github.com/saltstack/salt/issues/55009#issue-506814412.
-
-.Collected on 2019-09-28
+.Updated on Thu 2019-10-24 (`2019.2.2` released on Wed 2019-10-23)
 [format="psv", separator="|", frame="all", grid="all", float="left", options="header, footer", cols="^.^4h,<.^20h,^.^8m,^.^8m,^.^8m,^.^8m,^.^8m,^.^8m,^.^8m,^.^4h,>.^8d,>.^8d", width="100"]
 |===
 ^.^|
@@ -20,8 +16,8 @@ NOTE: This page will be useful for future planning: https://github.com/saltstack
 
 ^.^h|
 ^.^h|
-^.^h|dev py3
-^.^h|dev py2
+^.^h|mstr py3
+^.^h|mstr py2
 ^.^h|19.2 py3
 ^.^h|19.2 py2
 ^.^h|18.3 py3
@@ -35,27 +31,27 @@ NOTE: This page will be useful for future planning: https://github.com/saltstack
 |debian-10
 |MP~X~
 |
-|\___
 |M--
+|
 |
 |M--
 |
 |3
 |_30/06_/24
-|_1,737_
+|_1,711_
 
 |B
 |debian-9
-|U--
 |
-|*UP-*
-|U--
+|
+|*MP-*
+|
 |
 |MP-
-|M--
-|5
+|
+|2
 |_30_/06/22
-|_1,006_
+|_980_
 
 |C
 |debian-8
@@ -64,11 +60,11 @@ NOTE: This page will be useful for future planning: https://github.com/saltstack
 |
 |
 |
-|U--
-|*UP-*
+|M--
+|*MP-*
 |2
 |30/06/20
-|276
+|250
 
 |D
 |ubuntu-18.04
@@ -81,87 +77,48 @@ NOTE: This page will be useful for future planning: https://github.com/saltstack
 |
 |4
 |30/04/23
-|1,310
+|1,284
 
 |E
-|ubuntu-1804
-|
-|
-|U--
-|
-|
-|
-|
-|1
-|^
-|^
-
-|F
 |ubuntu-16.04
 |
 |
-|
+|M--
 |
 |
 |MP-
 |MP-
-|2
+|3
 |30/04/21
-|580
+|554
+
+|F
+|centos-8
+|M--
+|
+|*M--*
+|
+|
+|
+|
+|2
+|30/09/29
+|3,629
 
 |G
-|ubuntu-1604
-|
-|
-|
-|
-|
-|U--
-|
-|1
-|^
-|^
-
-|H
-|ubuntu-14.04
-|
-|
-|
-|
-|
-|
-|
-|0
-|*_30/04/19_*
-|*_-151_*
-
-|I
-|centos-8
-|\___
-|
-|\___
-|\___
-|
-|\___
-|
-|0
-|30/09/29
-|3,655
-
-|J
 |centos-7
-|MP-
+|
 |
 |MP-
 |M--
 |
 |MP-
 |
-|4
+|3
 |30/06/24
-|1,737
+|1,711
 
-|K
+|H
 |centos-6
 |
 |
@@ -172,100 +129,48 @@ NOTE: This page will be useful for future planning: https://github.com/saltstack
 |MP~X~
 |2
 |30/11/20
-|429
+|403
 
-|L
+|I
+|fedora-31
+|MP-
+|
+|*MP-*
+|
+|
+|
+|
+|2
+|_???_
+|_???_
+
+|J
 |fedora-30
-|MP-
 |
-|MP-
 |
-|\___
 |
-|\___
+|
+|*MP~!~*
+|
+|M--
 |2
 |_31/05/20_
-|_246_
+|_220_
 
-|M
-|fedora-29
-|U--
-|
-|U--
-|U--
-|M--
-|*UP~X~*
-|MP-
-|6
-|_22/11/19_
-|_55_
-
-|N
-|fedora-28
-|
-|
-|
-|
-|
-|U--
-|U--
-|2
-|*_28/05/19_*
-|*_-123_*
-
-|O
+|K
 |opensuse-leap-_15.1_
 |MP-
 |
 |MP-
-|M--
+|
 |
 |MP~X~
 |MP-
-|5
+|4
 |30/11/20
-|429
+|403
 
-|P
-|opensuse-leap-_15.0_
-|
-|
-|
-|
-|
-|
-|
-|0
-|30/11/19
-|63
-
-|Q
-|opensuse-leap-42
-|
-|
-|
-|
-|
-|U--
-|U--
-|2
-|*_01/07/19_*
-|*_-89_*
-
-|R
-|opensuse-423
-|
-|
-|
-|
-|
-|U--
-|
-|1
-|*_^_*
-|*_^_*
-
-|S
+|L
 |amazonlinux-2
 |
 |MP-
@@ -276,9 +181,9 @@ NOTE: This page will be useful for future planning: https://github.com/saltstack
 |MP-
 |4
 |_01/01/23_
-|_1,191_
+|_1,165_
 
-|T
+|M
 |amazonlinux-1
 |
 |
@@ -291,7 +196,7 @@ NOTE: This page will be useful for future planning: https://github.com/saltstack
 |*_???_*
 |*_???_*
 
-|U
+|N
 |arch-base-latest
 |
 |MP-
@@ -306,14 +211,14 @@ NOTE: This page will be useful for future planning: https://github.com/saltstack
 
 ^.^h|
 ^.^h|Count
-^.^h|7
+^.^h|5
 ^.^h|2
-^.^h|7
 ^.^h|8
+^.^h|4
 ^.^h|1
-^.^h|15
 ^.^h|10
-^.^h|50
+^.^h|7
+^.^h|37
 ^.^h|
 ^.^h|
 |===
